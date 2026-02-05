@@ -29,11 +29,6 @@ namespace KoneksiDatabase
 			InitializeComponent();
 		}
 
-        private void FrmMain_Load_1(object sender, EventArgs e)
-        {
-			
-        }
-
         private void label7_Click(object sender, EventArgs e)
         {
 
@@ -61,17 +56,19 @@ namespace KoneksiDatabase
 				ds.Clear();
 				adapter.Fill(ds);
 				koneksi.Close();
-				dataGridView1.DataSource = ds.Tables[0];
-				dataGridView1.Columns[0].Width = 100;
-				dataGridView1.Columns[0].HeaderText = "ID Pengguna";
-				dataGridView1.Columns[1].Width = 150;
-				dataGridView1.Columns[1].HeaderText = "Username";
-				dataGridView1.Columns[2].Width = 120;
-				dataGridView1.Columns[2].HeaderText = "Password";
-				dataGridView1.Columns[3].Width = 120;
-				dataGridView1.Columns[3].HeaderText = "Nama Pengguna";
-				dataGridView1.Columns[4].Width = 120;
-				dataGridView1.Columns[4].HeaderText = "Level";
+
+				// Use the DataGridView created by the designer (dataGridView2)
+				dataGridView2.DataSource = ds.Tables[0];
+				dataGridView2.Columns[0].Width = 100;
+				dataGridView2.Columns[0].HeaderText = "ID Pengguna";
+				dataGridView2.Columns[1].Width = 150;
+				dataGridView2.Columns[1].HeaderText = "Username";
+				dataGridView2.Columns[2].Width = 120;
+				dataGridView2.Columns[2].HeaderText = "Password";
+				dataGridView2.Columns[3].Width = 120;
+				dataGridView2.Columns[3].HeaderText = "Nama Pengguna";
+				dataGridView2.Columns[4].Width = 120;
+				dataGridView2.Columns[4].HeaderText = "Level";
 
 				textBox1.Clear();
 				textBox2.Clear();
@@ -89,8 +86,6 @@ namespace KoneksiDatabase
 			{
 				MessageBox.Show(ex.ToString());
 			}
-
-
 		}
 	}
 }

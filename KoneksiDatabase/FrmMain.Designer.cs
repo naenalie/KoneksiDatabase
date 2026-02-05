@@ -228,7 +228,7 @@
 			this.Controls.Add(this.label1);
 			this.Name = "FrmMain";
 			this.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen;
-			this.Load += new System.EventHandler(this.FrmMain_Load_1);
+			this.Load += new System.EventHandler(this.FrmMain_Load);
 			((System.ComponentModel.ISupportInitialize)(this.dataGridView2)).EndInit();
 			this.ResumeLayout(false);
 			this.PerformLayout();
@@ -243,7 +243,7 @@
         private System.Windows.Forms.Button btnUpdate;
         private System.Windows.Forms.Button btnSearch;
         private System.Windows.Forms.Button btnSave;
-        private System.Windows.Forms.ComboBox CBLevel;
+        private System.Windows.Forms.ComboBox ComboBox1;
         private System.Windows.Forms.TextBox txtNama;
         private System.Windows.Forms.TextBox txtUsername;
         private System.Windows.Forms.TextBox txtPassword;
